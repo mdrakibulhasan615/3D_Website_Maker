@@ -8,7 +8,7 @@ import type { DragSource } from "@/interactions/dragStore";
 import { insertTemplate } from "@/commands/templates";
 import { SectionThumb } from "./SectionThumb";
 
-const CATEGORIES: ComponentCategory[] = ["Structure", "Basic", "Sections"];
+const CATEGORIES: ComponentCategory[] = ["Structure", "Basic", "3D", "Sections"];
 
 /**
  * Pointer down on an item: drag it onto the canvas/Layers — or, if the pointer

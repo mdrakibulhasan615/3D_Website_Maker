@@ -177,6 +177,40 @@ const heroSplit: SectionTemplate = {
     ]),
 };
 
+const hero3D: SectionTemplate = {
+  id: "hero-3d",
+  name: "Hero · 3D",
+  description: "Headline next to a rotating 3D scene.",
+  category: "Hero",
+  build: () =>
+    el("Section", { name: "Hero", styles: { base: { backgroundColor: C.ink, color: C.paper } } }, [
+      el(
+        "Container",
+        {
+          name: "Split",
+          styles: {
+            base: { width: "100%", maxWidth: 1120, gap: 24, alignItems: "stretch" },
+            md: { flexDirection: "row", alignItems: "center", gap: 48 },
+          },
+        },
+        [
+          el("Container", { name: "Copy", styles: { base: { flex: 1, gap: 20, alignItems: "flex-start" } } }, [
+            heading("Websites with depth", "h1"),
+            el("Text", {
+              props: { text: "Drop real 3D into any section. Drag to rotate it on the live site." },
+              styles: { base: { fontSize: 18, color: "#94a3b8", maxWidth: 520 } },
+            }),
+            el("Button", { props: { label: "Get started" } }),
+          ]),
+          el("Scene3D", {
+            props: { shape: "torusKnot", finish: "metal", lighting: "dramatic", color: "#a5b4fc" },
+            styles: { base: { flex: 1, height: 320 }, md: { height: 460 } },
+          }),
+        ],
+      ),
+    ]),
+};
+
 const features: [string, string, string][] = [
   ["◆", "Visual editing", "Place real components and see exactly what ships."],
   ["●", "Responsive", "Tune every element for mobile, tablet and desktop."],
@@ -409,6 +443,6 @@ const ctaBand: SectionTemplate = {
     ),
 };
 
-export const SECTION_TEMPLATES: SectionTemplate[] = [heroCentered, heroSplit, featureGrid, bentoGrid, pricing, testimonials, ctaBand];
+export const SECTION_TEMPLATES: SectionTemplate[] = [heroCentered, heroSplit, hero3D, featureGrid, bentoGrid, pricing, testimonials, ctaBand];
 
 export const TEMPLATE_BY_ID: Record<string, SectionTemplate> = Object.fromEntries(SECTION_TEMPLATES.map((t) => [t.id, t]));

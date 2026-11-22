@@ -433,7 +433,8 @@ File tree → zip / GitHub repo / Vercel deploy hook
 - [ ] Motion panel in Inspector: presets (Fade Up, Parallax, Pin & Scrub, Stagger Reveal, Text Split)
 - [ ] Timeline Controller: tracks, keyframes, easing editor, scrubbing via `timeline.progress()`
 - [ ] Motion components: Parallax Container, Sticky Scroll Stack, Horizontal Scroll, Marquee
-- [ ] `packages/three`: shared Canvas + drei `<View>`; Scene3D block (GLTF upload, lighting presets, orbit/auto-rotate)
+- [x] Scene3D block (`packages/components/src/primitives/Scene3D.tsx`, lazy-loaded): built-in shapes or GLTF URL, color, finish, lighting presets, auto-rotate, drag-to-orbit on the live site; broken model URLs fall back to a shape; "Hero · 3D" template
+- [ ] Shared Canvas + drei `<View>` (today: one WebGL canvas per block) and GLTF upload (today: URL only)
 - [ ] Scroll-linked 3D: bind `three.rotation.y` / camera position tracks to scroll progress
 - [ ] Spline Embed block (lazy)
 - [ ] Asset upload with GLTF compression worker

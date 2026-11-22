@@ -31,6 +31,18 @@ const THUMBS: Record<string, ReactNode> = {
       <div className="h-[70%] flex-1 rounded bg-neutral-200" />
     </div>
   ),
+  "hero-3d": (
+    <div className="flex h-full items-center gap-2 bg-neutral-800 px-1">
+      <div className="flex flex-1 flex-col gap-1">
+        {bar("90%", 5, "bg-neutral-300")}
+        {bar("60%", 3, "bg-neutral-500")}
+        {bar("30%", 5, "bg-indigo-500")}
+      </div>
+      <div className="flex flex-1 justify-center">
+        <div className="h-8 w-8 rounded-full border-[5px] border-indigo-300" />
+      </div>
+    </div>
+  ),
   "feature-grid": (
     <div className="flex h-full flex-col items-center justify-center gap-1">
       {bar("45%", 4, "bg-neutral-400")}

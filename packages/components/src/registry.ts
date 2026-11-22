@@ -37,7 +37,7 @@ export type RenderArgs<P> = {
   children?: ReactNode;
 };
 
-export type ComponentCategory = "Structure" | "Basic" | "Sections";
+export type ComponentCategory = "Structure" | "Basic" | "Sections" | "3D";
 
 // `P = any` is deliberate: the registry holds many components with different
 // prop types. Each individual definition is still fully typed (see defineComponent).

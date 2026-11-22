@@ -8,6 +8,7 @@ import { Image } from "./primitives/Image";
 import { Button } from "./primitives/Button";
 import { Navbar } from "./primitives/Navbar";
 import { Footer } from "./primitives/Footer";
+import { Scene3D } from "./primitives/Scene3D";
 
 export const componentList: ComponentDefinition[] = [
   Page,
@@ -18,6 +19,7 @@ export const componentList: ComponentDefinition[] = [
   Button,
   Navbar,
   Footer,
+  Scene3D,
 ];
 
 /** Lookup by type name: registry["Text"] → the Text definition. */
